@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For My Doby ❤️</title>
+
+<style>
+body {
+  background: #fff0f5;
+  font-family: Arial;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.card {
+  background: white;
+  width: 360px;
+  padding: 20px;
+  margin: auto;
+  border-radius: 15px;
+  box-shadow: 0 0 15px #ff9aad;
+}
+
+img {
+  width: 220px;
+  border-radius: 12px;
+  margin: 10px;
+  box-shadow: 0 0 8px pink;
+}
+
+h1 { color: #ff2e63; }
+
+button {
+  padding: 10px 16px;
+  margin: 8px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#yes {
+  background: #ff2e63;
+  color: white;
+}
+
+#no {
+  background: #666;
+  color: white;
+  position: relative;
+}
+
+.hidden { display: none; }
+
+.love {
+  font-style: italic;
+  color: #d6336c;
+}
+
+</style>
+</head>
+
+<body>
+
+<audio controls autoplay loop style="width:250px;">
+  <source src="tari-ankh-no-afini.mp3" type="audio/mpeg">
+</audio>
+
+<div class="card">
+
+<h2>Hey My Doby ❤️</h2>
+
+<img src="photo.jpg">
+
+<p>From your Dono with full courage 😅</p>
+
+<h3>Kopila ji, will you be my Valentine?</h3>
+
+<p class="love">"Doby, timi mero mutu ko tukara hau" 💞</p>
+
+<p>I promise:</p>
+<p>
+✔ Unlimited momo dates  
+<br>✔ Nepali x Gujarati forever fusion  
+<br>✔ I’ll share my last momo with you 😭  
+<br>✔ Dono will never say “I’m busy”  
+</p>
+
+<button id="yes" onclick="yesLove()">YES 😍</button>
+<button id="no" onmouseover="bhag()">NO 😤</button>
+
+<div id="result" class="hidden">
+  <h2>YAYYYYY! 🎉💖</h2>
+
+  <p>Dono officially luckiest Gujarati boy!</p>
+
+  <p>Plan locked:</p>
+  <p>
+  👉 Momo date at our spot  
+  <br>👉 Long walk holding hands  
+  <br>👉 I’ll listen to all your gossips without only saying “hmm” 😂
+  </p>
+
+  <h3>Love you Doby ❤️ — Your Dono</h3>
+</div>
+
+</div>
+
+<script>
+function bhag() {
+  let b = document.getElementById("no");
+  b.style.top = Math.random() * 200 + "px";
+  b.style.left = Math.random() * 200 + "px";
+}
+
+function yesLove() {
+  document.getElementById("result").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
